@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Tashkent heat-risk index (Hazard-Exposure-Vulnerability): code and data"
+authors:
+  - family-names: Uktamov
+    given-names: Sherozbek
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/Sherozbek2805/tashkent-heat-risk"
+doi: 10.5281/zenodo.25073257

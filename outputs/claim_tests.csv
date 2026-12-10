@@ -1,0 +1,12 @@
+﻿claim,evidence,verdict
+C1 high-risk districts,"2/4 of the claimed districts are in the top 4 by mean HEV (top 4: Shayxontohur, Olmazor, Mirobod, Yakkasaroy)",PARTLY
+C2 high V + LST + density,"all three parts above average in: ['Olmazor', 'Shayxontohur']",PARTLY
+"C3 low-risk districts, low V","3/4 in bottom 4; V below average in: ['Bektemir', 'Chilonzor', 'Sergeli', ""Mirzo-Ulug'bek""]",PARTLY
+C4 MU & Chilonzor LST; Sergeli & Bektemir density,"largest negative part as claimed in: [""Mirzo-Ulug'bek"", 'Chilonzor', 'Bektemir']",PARTLY
+C5 V inflates HEV autocorrelation,I = 0.827; H+E 0.581; V shuffled across districts 0.734; V scattered 0.197,SUPPORTED
+C6 H and E pull apart,"H+E+ -41% vs chance; opposite +58%; r(H,E) -0.373, p 3.3e-08",SUPPORTED
+C7 vegetation explains density–LST,31% mediated by NDVI; direct β -0.296 remains,PARTLY
+C8 density unrelated to NDBI,r -0.039 (p 0.345); NDBI–NDVI r -0.93,SUPPORTED
+"C9 apartment areas denser, greener, cooler","denser True, greener True, cooler True; dens–NDBI partial r | blocks +0.093",SUPPORTED
+C10 greenery cools more in apartment areas,"°C per +0.1 NDVI: apartment -2.37, low-rise -1.90; p 0.000878",SUPPORTED
+"C11 traditional N/NW/E, high-rise centre/NE","most low-rise ['S', 'SE', 'NW']; most apartment ['SW', 'NE', 'centre']",PARTLY

@@ -1,0 +1,6 @@
+# large rasters: in the Zenodo archive only
+data/ndvi_clipped_mahallas.tif
+data/Tashkent_NDBI_2025.tif
+.venv/
+.ipynb_checkpoints/
+__pycache__/

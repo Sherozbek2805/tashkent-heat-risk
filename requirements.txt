@@ -1,0 +1,18 @@
+# Python 3.13 — exact versions used for the paper
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+matplotlib==3.11.2
+geopandas==1.2.1
+pyogrio==0.13.0
+shapely==2.2.0
+rasterio==1.5.2
+rasterstats==0.23.0
+libpysal==4.15.1
+esda==2.10.0
+spreg==1.9.2
+mapclassify==2.11.0
+scikit-learn==1.9.1
+statsmodels==0.15.0
+ipykernel==7.4.0
+nbconvert==7.17.2
