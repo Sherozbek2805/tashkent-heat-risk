@@ -3,7 +3,7 @@
 Code and data for the paper:
 
 > S. Uktamov. *Where does heat risk concentrate across Tashkent at the neighborhood scale, and how do
-> constructional choices affect the heat risk index?* (2026, under review). Archived code and data: https://doi.org/10.5281/zenodo.25073257
+> constructional choices affect the heat risk index?* (2026, under review). Preprint: https://doi.org/10.31223/X5ZR7B. Archived code and data: https://doi.org/10.5281/zenodo.25073257
 
 The study builds a heat-risk index for Tashkent's 585 mahallas (neighborhood administrative units)
 from three components defined by the IPCC framework:
